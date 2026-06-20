@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Web Pizza Shop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="game-container">
+        <div id="ui-panel">
+            <div id="order-display">
+                <h2>Pedido Atual:</h2>
+                <p id="order-text">Aguardando cliente...</p>
+            </div>
+            <div id="timer-display">Tempo: <span id="time-left">0</span>s</div>
+            <div id="score-display">Pontos: <span id="score">0</span></div>
+        </div>
+
+        <div id="kitchen-table">
+            <div id="pizza-base" class="empty">
+                </div>
+        </div>
+
+        <div class="tray" id="dough-tray">
+            <h3>Escolha a Massa:</h3>
+            <button onclick="selectDough('salgada')">Massa Salgada</button>
+            <button onclick="selectDough('doce')">Massa Doce</button>
+        </div>
+
+        <div class="tray" id="ingredient-tray">
+            <h3>Ingredientes:</h3>
+            <div id="ingredients-list">
+                </div>
+        </div>
+
+        <button id="serve-btn" onclick="checkOrder()">ENTREGAR PIZZA</button>
+    </div>
+
+    <script src="code.js"></script>
+</body>
+</html>
